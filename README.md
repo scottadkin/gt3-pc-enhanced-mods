@@ -102,7 +102,7 @@ UPDATE ENEMY_CARS SET TurbineKit='tk_altoworks_sport_ltd_97_d'
 
 ## Give All AI Cars Most Powerful Intercooler Upgrade
 ```
-UPDATE ENEMY_CARS SET Intercooler='Ic_z_r_2by2_tt_98_b'
+UPDATE ENEMY_CARS SET Intercooler='Ic_z_r_2by2_tt_98_b';
 ```
 
 ## Give Ai Most Power Turbo Upgrades + Longer Gear Ratios
