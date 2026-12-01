@@ -211,3 +211,12 @@ INSERT INTO NATUNE ('Label', 'Car', 'Kind', 'CurveRpmAdd', 'RevLimitAdd', 'Torqu
 
 ```
 
+## Failed Attempt to Remove AI Driving Aids
+```
+
+
+INSERT INTO ASCC ("Label", "Car", "Kind", "VSCParam1Levels", "VSCParam1Default", "VSCParam2", "VSCParam1Min", "VSCParam1Max", "VSCBrakeOn", "VSCBrakeOff", "VSCParamBLevels", "VSCParamBMin", "VSCParamBMax", "VSCParamBDefault", "VUCBrakeOn", "VUCBrakeOff", "VUCParam1Levels", "VUCParam1Min", "VUCParam1Max", "VUCParam1Default", "VUCParam2", "VUCParamBLevels", "VUCParamBMin", "VUCParamBMax", "VUCParamBDefault", "Price") VALUES ('really_off', '00000', 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0);
+INSERT INTO TCSC ("Label", "Car", "Kind", "TCSDefault", "TCSLevels", "ThrottleGain", "FadeGain", "TCSMin", "TCSMax", "FadeStart", "Price") VALUES ('really_off', '00000', 0, 0, 0, 0, 0, 0, 0, 0, 0);
+UPDATE ENEMY_CARS SET ASCC='really_off', TCSC='really_off', TCSCLevel=0, ASCCLevel=0;
+
+```
