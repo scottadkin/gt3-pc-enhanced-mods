@@ -37,6 +37,12 @@ UPDATE EngineBalance SET price=1
 UPDATE Displacement SET price=1
 ```
 
+## Unlock Region Locked Cars
+Allows cars like the Diablo to appear in events.
+```
+UPDATE CAR SET RegionLock=0;
+```
+
 ## Remove AI Max Throttle Limits
 ```
 UPDATE EVENT SET EnemySkillA_RWD=100,
@@ -219,4 +225,17 @@ INSERT INTO ASCC ("Label", "Car", "Kind", "VSCParam1Levels", "VSCParam1Default",
 INSERT INTO TCSC ("Label", "Car", "Kind", "TCSDefault", "TCSLevels", "ThrottleGain", "FadeGain", "TCSMin", "TCSMax", "FadeStart", "Price") VALUES ('really_off', '00000', 0, 0, 0, 0, 0, 0, 0, 0, 0);
 UPDATE ENEMY_CARS SET ASCC='really_off', TCSC='really_off', TCSCLevel=0, ASCCLevel=0;
 
+```
+
+
+## Make all cars 4wd
+```
+UPDATE ENEMY_CARS SET DriveTrain='dt_fto_lm_race_00_a';
+UPDATE CAR SET DriveTrain='dt_fto_lm_race_00_a';
+```
+
+## Make na Turbo Overpowered
+Cars without turbos get 3x power
+```
+UPDATE TURBINEKIT SET TorqueBottomRate=300,TorqueTopRate=300 WHERE Label='na'
 ```
