@@ -154,6 +154,11 @@ UPDATE ENEMY_CARS SET NATune='nt_beetle_20_00_c';
 UPDATE BRAKE SET BrakeTorqueF=0,BrakeTorqueR=0
 ```
 
+## 0-100 Brake Bias
+```
+UPDATE BRAKE SET BrakeTorqueF=0,BrakeTorqueR=100
+```
+
 
 ## Like The Wind
 - Give All AI Cars Dodge Viper Engine, drivetrain, gearing and remove turbos and mufflers.(Changing racing modifier changes the car model)
